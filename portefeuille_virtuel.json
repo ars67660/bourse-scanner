@@ -1,6 +1,6 @@
 {
   "initial_capital": 10000.0,
-  "cash": 2854.6377230627645,
+  "cash": 2852.688059818458,
   "positions": [
     {
       "name": "TotalEnergies",
@@ -93,36 +93,6 @@
       "timeframe": "15 minutes"
     },
     {
-      "name": "Meta Platforms (META)",
-      "symbol": "META",
-      "side": "LONG",
-      "score": 87,
-      "entry": 703.0399780273438,
-      "last_price": 703.0399780273438,
-      "sl": 699.7223161969866,
-      "tp": 707.4635271344866,
-      "tp_long": 709.6753016880581,
-      "qty": 1.0830657078480865,
-      "capital": 761.4384914476883,
-      "opened_at": "2027-01-01T12:47:50+00:00",
-      "timeframe": "15 minutes"
-    },
-    {
-      "name": "Alphabet / Google (GOOGL)",
-      "symbol": "GOOGL",
-      "side": "LONG",
-      "score": 83,
-      "entry": 281.0400085449219,
-      "last_price": 281.0400085449219,
-      "sl": 279.96756635393416,
-      "tp": 282.46993146623885,
-      "tp_long": 283.1848929268973,
-      "qty": 2.709359764789428,
-      "capital": 761.4384914476883,
-      "opened_at": "2027-01-01T12:47:50+00:00",
-      "timeframe": "15 minutes"
-    },
-    {
       "name": "EUR/GBP",
       "symbol": "EURGBP=X",
       "side": "SHORT",
@@ -135,6 +105,36 @@
       "qty": 679.4890023925714,
       "capital": 565.0087095127574,
       "opened_at": "2027-01-01T12:47:50+00:00",
+      "timeframe": "15 minutes"
+    },
+    {
+      "name": "Meta Platforms (META)",
+      "symbol": "META",
+      "side": "LONG",
+      "score": 87,
+      "entry": 703.0399780273438,
+      "last_price": 703.0399780273438,
+      "sl": 699.7223161969866,
+      "tp": 707.4635271344866,
+      "tp_long": 709.6753016880581,
+      "qty": 1.0823261905877162,
+      "capital": 760.9185812492067,
+      "opened_at": "2027-01-01T20:40:01+00:00",
+      "timeframe": "15 minutes"
+    },
+    {
+      "name": "Alphabet / Google (GOOGL)",
+      "symbol": "GOOGL",
+      "side": "LONG",
+      "score": 83,
+      "entry": 281.0400085449219,
+      "last_price": 281.0400085449219,
+      "sl": 279.96756635393416,
+      "tp": 282.46993146623885,
+      "tp_long": 283.1848929268973,
+      "qty": 2.6950226458180215,
+      "capital": 757.4091874094547,
+      "opened_at": "2027-01-01T20:40:01+00:00",
       "timeframe": "15 minutes"
     }
   ],
@@ -20910,7 +20910,45 @@
       "pnl_eur": -2.907617043228567,
       "exit_reason": "Stop-loss",
       "closed_at": "2027-01-01T12:47:46+00:00"
+    },
+    {
+      "name": "Meta Platforms (META)",
+      "symbol": "META",
+      "side": "LONG",
+      "score": 87,
+      "entry": 703.0399780273438,
+      "last_price": 703.0399780273438,
+      "sl": 699.7223161969866,
+      "tp": 707.4635271344866,
+      "tp_long": 709.6753016880581,
+      "qty": 1.0830657078480865,
+      "capital": 761.4384914476883,
+      "opened_at": "2027-01-01T12:47:50+00:00",
+      "timeframe": "15 minutes",
+      "exit": 699.7223161969866,
+      "pnl_eur": -3.5932457586963023,
+      "exit_reason": "Stop-loss",
+      "closed_at": "2027-01-01T20:39:56+00:00"
+    },
+    {
+      "name": "Alphabet / Google (GOOGL)",
+      "symbol": "GOOGL",
+      "side": "LONG",
+      "score": 83,
+      "entry": 281.0400085449219,
+      "last_price": 281.0400085449219,
+      "sl": 279.96756635393416,
+      "tp": 282.46993146623885,
+      "tp_long": 283.1848929268973,
+      "qty": 2.709359764789428,
+      "capital": 761.4384914476883,
+      "opened_at": "2027-01-01T12:47:50+00:00",
+      "timeframe": "15 minutes",
+      "exit": 279.96756635393416,
+      "pnl_eur": -2.9056317223247343,
+      "exit_reason": "Stop-loss",
+      "closed_at": "2027-01-01T20:39:56+00:00"
     }
   ],
-  "last_cycle": "2027-01-01T12:47:50+00:00"
+  "last_cycle": "2027-01-01T20:40:01+00:00"
 }
