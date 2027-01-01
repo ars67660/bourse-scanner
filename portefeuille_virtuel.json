@@ -1,6 +1,6 @@
 {
   "initial_capital": 10000.0,
-  "cash": 3430.5757392651853,
+  "cash": 3425.1092196505692,
   "positions": [
     {
       "name": "TotalEnergies",
@@ -63,21 +63,6 @@
       "timeframe": "15 minutes"
     },
     {
-      "name": "Meta Platforms (META)",
-      "symbol": "META",
-      "side": "LONG",
-      "score": 87,
-      "entry": 703.0399780273438,
-      "last_price": 703.0399780273438,
-      "sl": 699.7223161969866,
-      "tp": 707.4635271344866,
-      "tp_long": 709.6753016880581,
-      "qty": 1.0845462585762502,
-      "capital": 762.4793777990848,
-      "opened_at": "2026-12-31T23:35:59+00:00",
-      "timeframe": "15 minutes"
-    },
-    {
       "name": "Tesla (TSLA)",
       "symbol": "TSLA",
       "side": "LONG",
@@ -88,21 +73,6 @@
       "tp": 393.37579345703125,
       "tp_long": 395.17369079589844,
       "qty": 1.9561788193006269,
-      "capital": 762.4793777990848,
-      "opened_at": "2026-12-31T23:35:59+00:00",
-      "timeframe": "15 minutes"
-    },
-    {
-      "name": "Alphabet / Google (GOOGL)",
-      "symbol": "GOOGL",
-      "side": "LONG",
-      "score": 83,
-      "entry": 281.0400085449219,
-      "last_price": 281.0400085449219,
-      "sl": 279.96756635393416,
-      "tp": 282.46993146623885,
-      "tp_long": 283.1848929268973,
-      "qty": 2.713063459351585,
       "capital": 762.4793777990848,
       "opened_at": "2026-12-31T23:35:59+00:00",
       "timeframe": "15 minutes"
@@ -120,6 +90,36 @@
       "qty": 12.232943292153003,
       "capital": 762.4793777990848,
       "opened_at": "2026-12-31T23:35:59+00:00",
+      "timeframe": "15 minutes"
+    },
+    {
+      "name": "Meta Platforms (META)",
+      "symbol": "META",
+      "side": "LONG",
+      "score": 87,
+      "entry": 703.0399780273438,
+      "last_price": 703.0399780273438,
+      "sl": 699.7223161969866,
+      "tp": 707.4635271344866,
+      "tp_long": 709.6753016880581,
+      "qty": 1.0838057303958495,
+      "capital": 761.9587568834073,
+      "opened_at": "2027-01-01T04:03:17+00:00",
+      "timeframe": "15 minutes"
+    },
+    {
+      "name": "Alphabet / Google (GOOGL)",
+      "symbol": "GOOGL",
+      "side": "LONG",
+      "score": 83,
+      "entry": 281.0400085449219,
+      "last_price": 281.0400085449219,
+      "sl": 279.96756635393416,
+      "tp": 282.46993146623885,
+      "tp_long": 283.1848929268973,
+      "qty": 2.711210979633935,
+      "capital": 761.9587568834072,
+      "opened_at": "2027-01-01T04:03:17+00:00",
       "timeframe": "15 minutes"
     }
   ],
@@ -20819,7 +20819,45 @@
       "pnl_eur": -2.990511021351497,
       "exit_reason": "Stop-loss",
       "closed_at": "2026-12-31T23:35:54+00:00"
+    },
+    {
+      "name": "Meta Platforms (META)",
+      "symbol": "META",
+      "side": "LONG",
+      "score": 87,
+      "entry": 703.0399780273438,
+      "last_price": 703.0399780273438,
+      "sl": 699.7223161969866,
+      "tp": 707.4635271344866,
+      "tp_long": 709.6753016880581,
+      "qty": 1.0845462585762502,
+      "capital": 762.4793777990848,
+      "opened_at": "2026-12-31T23:35:59+00:00",
+      "timeframe": "15 minutes",
+      "exit": 699.7223161969866,
+      "pnl_eur": -3.5981577253350383,
+      "exit_reason": "Stop-loss",
+      "closed_at": "2027-01-01T04:03:11+00:00"
+    },
+    {
+      "name": "Alphabet / Google (GOOGL)",
+      "symbol": "GOOGL",
+      "side": "LONG",
+      "score": 83,
+      "entry": 281.0400085449219,
+      "last_price": 281.0400085449219,
+      "sl": 279.96756635393416,
+      "tp": 282.46993146623885,
+      "tp_long": 283.1848929268973,
+      "qty": 2.713063459351585,
+      "capital": 762.4793777990848,
+      "opened_at": "2026-12-31T23:35:59+00:00",
+      "timeframe": "15 minutes",
+      "exit": 279.96756635393416,
+      "pnl_eur": -2.9096037206357237,
+      "exit_reason": "Stop-loss",
+      "closed_at": "2027-01-01T04:03:11+00:00"
     }
   ],
-  "last_cycle": "2026-12-31T23:35:59+00:00"
+  "last_cycle": "2027-01-01T04:03:17+00:00"
 }
